@@ -7,8 +7,18 @@
       description: "Learning Management System",
       image: "Projects/Screenshot 2025-09-06 211412.png",
       tags: ["MERN"],
-      demo: "#",
-      githubUrl: "#",
+      demo: "https://mern-e-learning-x.vercel.app/",
+      githubUrl: "https://github.com/vinayakcr7/Mern-ELearningX-",
+    },
+
+    {
+      id: 2,
+      title: "News Nation ",
+      description: "News Portal",
+      image: "/Projects/news-nation.png",
+      tags: ["NEWS"],
+      demo: "https://news-portal-five-orcin.vercel.app/",
+      githubUrl: "https://github.com/vinayakcr7/News-Portal",
     },
 ];
  
@@ -59,7 +69,7 @@
                 <div className="flex justify-between items-center">
                   <div className="flex space-x-3">
                     <a
-                      href={project.demoUrl}
+                      href={project.demo}
                       target="_blank"
                       className="text-foreground/80 hover:text-primary transition-colors duration-300"
                     >
